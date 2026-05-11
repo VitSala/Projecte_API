@@ -1,25 +1,31 @@
 # Projecte_API
 
-Este proyecto es una herramienta de consola diseñada para la administración técnica de plantillas de fútbol. Permite gestionar una base de datos de jugadores de élite, integrando la manipulación de datos en formato JSON con la visualización multimedia a través del navegador.
+# Football Management API (Python Edition)
 
-### Características Principales
-* **Registro de Jugadores:** Permite añadir nuevos perfiles incluyendo nombre, posición, edad, equipo, nacionalidad y URL de imagen.
-* **Búsqueda Dinámica:** Localiza la ficha técnica de un jugador y abre automáticamente su fotografía oficial en el navegador web predeterminado.
-* **Listado de Plantilla:** Genera un reporte detallado con el total de jugadores registrados y sus datos principales.
-* **Eliminación de Registros:** Borra de forma permanente los datos de un jugador seleccionado para mantener la base de datos actualizada.
+Este proyecto consiste en una herramienta integral de gestión de datos futbolísticos desarrollada en Python. El sistema permite centralizar información detallada de jugadores de élite mediante un flujo de trabajo basado en operaciones **CRUD** (Create, Read, Update, Delete) y persistencia de datos en formato **JSON**.
 
-### Estructura del Proyecto
-* **Projecte_API.py:** Contiene la lógica de la aplicación y las funciones CRUD.
-* **Diccionari_API.json:** Base de datos persistente que utiliza una estructura de diccionario anidado.
+### 📋 Vista General
+La aplicación está diseñada para administradores de bases de datos deportivas que necesitan un control rápido y eficiente sobre la plantilla. No solo gestiona texto, sino que integra funcionalidades multimedia al vincular y visualizar imágenes oficiales de los deportistas.
 
-### Especificaciones de Datos
-Cada registro en el archivo JSON sigue esta estructura técnica:
-* **Clave:** Nombre del jugador.
-* **Valores:** Posición (lista), edad (entero), equipo (string), nacionalidad (string) e imagen (URL).
+### ✨ Funcionalidades Detalladas
+* **Gestión de Altas (Create):** Formulario dinámico para registrar jugadores incluyendo nombre, posición, edad, club actual, nacionalidad y enlace a fotografía.
+* **Consulta Inteligente (Read):** Sistema de búsqueda por nombre que extrae la ficha técnica completa y lanza automáticamente el navegador web para mostrar la imagen del jugador.
+* **Auditoría de Plantilla (List):** Generador de reportes en consola que muestra el total de jugadores registrados y un desglose línea por línea de sus atributos principales.
+* **Control de Bajas (Delete):** Borrado selectivo de registros para mantener la base de datos actualizada según el mercado de fichajes.
 
-### Instrucciones de Configuración
-1. Descarga el repositorio en tu equipo.
-2. Abre `Projecte_API.py` y asegúrate de que la variable `json_file` apunte correctamente a la ubicación del archivo `Diccionari_API.json`.
-3. Ejecuta el programa:
-   ```bash
-   python Projecte_API.py
+### 🛠️ Especificaciones Técnicas
+* **Persistencia de Datos:** Los datos se almacenan en `Diccionari_API.json`, estructurado como un objeto de objetos para garantizar búsquedas rápidas por clave única (nombre del jugador).
+* **Codificación UTF-8:** Soporte completo para caracteres especiales y tildes en nombres (ej: Mbappé, Ødegaard).
+* **Integración de Sistema:** Uso de la librería `webbrowser` para interactuar con el sistema operativo y mostrar contenido visual.
+
+### 📂 Estructura del Archivo JSON
+Los perfiles de los jugadores siguen este esquema técnico:
+
+```json
+"Nombre del Jugador": {
+  "posicio": ["Lista de posiciones"],
+  "edat": Integer,
+  "equip": "Nombre del Club",
+  "nacionalitat": "País",
+  "imagen": "URL de imagen"
+}
