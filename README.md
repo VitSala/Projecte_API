@@ -5,8 +5,8 @@ Sistema desarrollado en Python para la administración de plantillas deportivas.
 Ideal para entender el manejo de archivos, lógica CRUD y estructuras de datos en proyectos reales.
 
 ### Funcionalidades
-* **Registro de jugadores:** Añade nombres, posiciones y dorsales.
-* **Bajas de plantilla:** Elimina registros de forma permanente por ID.
+* **Registro de jugadores:** Añade nombres, posiciones, equipos y edades.
+* **Bajas de plantilla:** Elimina registros de forma permanente por nombres.
 * **Consulta de datos:** Listado completo de la base de datos actual.
 
 ### Tecnologías
